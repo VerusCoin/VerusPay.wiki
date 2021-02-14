@@ -13,4 +13,4 @@ What you'll need
 - Links to all the free software that you will need to download
 	- [VerusCoin Github](https://github.com/VerusCoin) A repository of all the Verus related software and tools you'll need
 	- [Verus Wiki](https://bootstrap.veruscoin.io/) A wealth of How-to guides for Verus
-	- [VerusPay](https://github.com/monkins1010/VerusPay) & [ChainTools](https://github.com/monkins1010/ChainTools) - Currently the most up to date software to use.
+	- [VerusPay](https://github.com/VerusCoin/VerusPay) & [ChainTools](https://github.com/monkins1010/ChainTools) - Currently the most up to date software to use.
