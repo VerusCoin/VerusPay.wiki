@@ -11,6 +11,9 @@ Then install some dependencies to allow chaintools to work with apache2 web serv
 
 `sudo apt --yes -qq install build-essential pkg-config libc6-dev m4 g++-multilib autoconf libtool ncurses-dev unzip git python python-zmq zlib1g-dev wget libcurl4-openssl-dev bsdmainutils automake curl screen unzip`
 
+
+`sudo apt --yes -qq install php libapache2-mod-php`
+
 `sudo apt --yes -qq install php-curl php-gd php-mbstring php-xml php-xmlrpc php-soap php-intl php-zip expect`
 
 `sudo cp -ar ~/ChainTools /var/www/html` Put the ChainTools folder in your website.
